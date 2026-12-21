@@ -1,0 +1,10 @@
+name: ara3457
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Houseplants Sowing Calendar — turns a sowing day for houseplants into germination, harvest and succession dates (ARA 3457, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3457:
+    main: src/main.cr
